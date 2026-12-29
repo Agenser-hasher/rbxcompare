@@ -1,0 +1,17 @@
+[package]
+name = "rbxcompare"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.87"
+description = "Compare two Roblox place or model files without opening Studio"
+license = "MIT"
+repository = "https://github.com/Agenser-hasher/rbxcompare"
+keywords = ["roblox", "diff", "rbxl", "rbxm"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+ruzstd = { version = "0.8", default-features = false, features = ["std"] }
+
+[profile.release]
+lto = true
+strip = true
